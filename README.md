@@ -1,88 +1,66 @@
 <img src="./banner.svg" width="100%" alt="Bhavya Jain: Software Engineer, Full Stack, AI" />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bhavya-jain-ai"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="mailto:bhavyajain2004@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/bhavya-jain-ai"><img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="mailto:bhavyajain2004@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="44" alt="Email" /></a>
 </p>
 
-## Hi, I'm Bhavya 👋
+<h3 align="center">I build full-stack web apps, backend APIs and AI-powered tools with LLMs and RAG.</h3>
 
-A Computer Science graduate (KIIT, 2026) who enjoys building things end to end: clean APIs, full-stack web apps and LLM-powered tools. Currently gaining hands-on experience as a Software Engineer Trainee.
+<p align="center">
+  🎓 B.Tech in Computer Science, KIIT University<br/>
+  🎯 Open to <b>Software Engineer</b> · <b>Full Stack Developer</b> · <b>AI Engineer</b> roles
+</p>
 
-- 🔭 Exploring **RAG** and **AI agents**
-- 🎯 Open to **Software Engineer**, **Full Stack Developer** and **AI Engineer** roles
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:58A6FF,100:7EE787&height=3" width="100%" />
 
-<img src="./flow.svg" width="100%" alt="How I build: frontend, API, data and AI layer" />
+## 🚀 What I've Built
 
-## 🚀 Projects
+### 🤖 [Algorithm Architect](https://github.com/BhavyaJain2004/DSA-RAG)
+**A RAG-powered mentor for Data Structures and Algorithms**
+- Retrieves from 1,500+ problems and theory notes using FAISS
+- Answers with Llama-3 and Mistral-7B through LangChain
+- Includes a visualizer, multi-language code generation and ASCII diagrams
 
-<table>
-<tr>
-<td width="50%" valign="top">
+`Python` `LangChain` `FAISS` `Hugging Face` `Streamlit`
 
-### [🤖 Algorithm Architect](https://github.com/BhavyaJain2004/DSA-RAG)
-RAG mentor for DSA: FAISS retrieval over 1,500+ problems and notes, Llama-3 and Mistral-7B answers, visualizer and ASCII diagrams.
+### 🏦 [Bhavya International Bank](https://github.com/BhavyaJain2004/BIB)
+**A full-stack banking system**
+- Account-number login with bcrypt password hashing
+- Validated fund transfers, deposits and full transaction history
 
-`Python` `LangChain` `FAISS` `Streamlit`
+`Node.js` `Express.js` `MongoDB` `bcrypt`
 
-</td>
-<td width="50%" valign="top">
+### 📈 [Stock Predictor](https://github.com/BhavyaJain2004/Stockpredictor)
+Predicts the next day’s closing price from Alpha Vantage market data using Linear Regression.
 
-### [🏦 Bhavya International Bank](https://github.com/BhavyaJain2004/BIB)
-Full-stack banking: bcrypt password hashing, account-number login, validated fund transfers and transaction history.
+`Python` `Jupyter` `Machine Learning`
 
-`Node.js` `Express` `MongoDB`
+### ⚡ More
+- ⌨️ [**TypeMaster**](https://github.com/BhavyaJain2004/TypeMaster): a 60-second typing speed and accuracy test in the terminal, built in Java
+- 💰 [**Bank Management System**](https://github.com/BhavyaJain2004/BankManagementSystem): accounts, deposits and transfers, built in C
+- 🌦️ [**Weather App**](https://github.com/BhavyaJain2004/WeatherApp): live city weather using the OpenWeather API
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [📈 Stock Predictor](https://github.com/BhavyaJain2004/Stockpredictor)
-Pulls market data from Alpha Vantage and predicts the next day’s closing price.
-
-`Python` `Linear Regression` `Jupyter`
-
-</td>
-<td width="50%" valign="top">
-
-### [⌨️ TypeMaster](https://github.com/BhavyaJain2004/TypeMaster)
-Terminal typing test: type a random paragraph in 60 seconds and check your speed and accuracy.
-
-`Java`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [💰 Bank System in C](https://github.com/BhavyaJain2004/BankManagementSystem)
-Open accounts, check balances, deposit, transfer and close accounts.
-
-`C`
-
-</td>
-<td width="50%" valign="top">
-
-### [🌦️ Weather App](https://github.com/BhavyaJain2004/WeatherApp)
-Search any city and get the latest weather from the OpenWeather API.
-
-`HTML` `CSS` `JavaScript`
-
-</td>
-</tr>
-</table>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:58A6FF,100:7EE787&height=3" width="100%" />
 
 ## 🧰 Tech Stack
 
-| Layer | Stack |
-|:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=py,js,ts,java,php,c" height="44" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,laravel" height="44" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,html,css" height="44" /> |
-| **Data & Cloud** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,gcp,aws" height="44" /> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman" height="44" /> |
-| **AI / ML** | `LangChain` `LangGraph` `RAG` `FAISS` `ChromaDB` `Hugging Face` `PyTorch` `QLoRA` |
+<p align="center">
+  <b>Languages</b><br/>
+  <img src="https://skillicons.dev/icons?i=py,js,ts,java,php,c" height="48" alt="Python, JavaScript, TypeScript, Java, PHP, C" />
+</p>
+<p align="center">
+  <b>Full Stack</b><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,nodejs,express,laravel" height="48" alt="React, Next.js, HTML, CSS, Node.js, Express, Laravel" />
+</p>
+<p align="center">
+  <b>Data, Cloud & Tools</b><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,gcp,aws,docker,git,linux,postman" height="48" alt="MySQL, MongoDB, GCP, AWS, Docker, Git, Linux, Postman" />
+</p>
+<p align="center">
+  <b>AI / ML</b><br/>
+  LangChain · LangGraph · RAG · FAISS · ChromaDB · Hugging Face · PyTorch · QLoRA
+</p>
 
 ## 📊 Activity
 
