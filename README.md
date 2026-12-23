@@ -7,31 +7,83 @@
 
 ## Hi, I'm Bhavya 👋
 
-I build backend systems, full-stack web apps and LLM-powered tools.
+A Computer Science graduate (KIIT, 2026) who enjoys building things end to end: clean APIs, full-stack web apps and LLM-powered tools. Currently gaining hands-on experience as a Software Engineer Trainee.
 
-- 🏏 **Now:** Software Engineer Trainee at Mo Magic Technologies, working on **CricGiri** (cricket scoring and management)
-- ⚙️ **Shipped:** 3 Laravel admin panels, and optimized and debugged 25+ APIs
-- 🤖 **Exploring:** RAG and AI agents
-- 🎯 **Open to:** Software Engineer · Full Stack Developer · AI Engineer roles
+- 🔭 Exploring **RAG** and **AI agents**
+- 🎯 Open to **Software Engineer**, **Full Stack Developer** and **AI Engineer** roles
 
-## Featured Work
+<img src="./flow.svg" width="100%" alt="How I build: frontend, API, data and AI layer" />
 
-### [Algorithm Architect](https://github.com/BhavyaJain2004/DSA-RAG)
-RAG-based DSA learning assistant over 1,500+ problems and theory notes, with a visualizer and multi-language code generation.
-<br/>`Python` `LangChain` `FAISS` `Llama-3` `Streamlit`
+## 🚀 Projects
 
-### [Bhavya International Bank](https://github.com/BhavyaJain2004/BIB)
-Full-stack banking app with bcrypt password hashing, validated fund transfers and transaction history.
-<br/>`Node.js` `Express` `MongoDB`
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Also built:** [Stock Predictor](https://github.com/BhavyaJain2004/Stockpredictor) · [TypeMaster](https://github.com/BhavyaJain2004/TypeMaster) · [Weather App](https://github.com/BhavyaJain2004/WeatherApp)
+### [🤖 Algorithm Architect](https://github.com/BhavyaJain2004/DSA-RAG)
+RAG mentor for DSA: FAISS retrieval over 1,500+ problems and notes, Llama-3 and Mistral-7B answers, visualizer and ASCII diagrams.
 
-## Tech Stack
+`Python` `LangChain` `FAISS` `Streamlit`
 
-<img src="https://skillicons.dev/icons?i=py,js,ts,java,php,nodejs,express,laravel,react,nextjs,mysql,mongodb,gcp,aws,docker,git,linux,postman&perline=9" alt="Tech stack" />
+</td>
+<td width="50%" valign="top">
 
-**AI:** LangChain · LangGraph · Hugging Face · FAISS · RAG
+### [🏦 Bhavya International Bank](https://github.com/BhavyaJain2004/BIB)
+Full-stack banking: bcrypt password hashing, account-number login, validated fund transfers and transaction history.
 
-## Activity
+`Node.js` `Express` `MongoDB`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [📈 Stock Predictor](https://github.com/BhavyaJain2004/Stockpredictor)
+Pulls market data from Alpha Vantage and predicts the next day’s closing price.
+
+`Python` `Linear Regression` `Jupyter`
+
+</td>
+<td width="50%" valign="top">
+
+### [⌨️ TypeMaster](https://github.com/BhavyaJain2004/TypeMaster)
+Terminal typing test: type a random paragraph in 60 seconds and check your speed and accuracy.
+
+`Java`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [💰 Bank System in C](https://github.com/BhavyaJain2004/BankManagementSystem)
+Open accounts, check balances, deposit, transfer and close accounts.
+
+`C`
+
+</td>
+<td width="50%" valign="top">
+
+### [🌦️ Weather App](https://github.com/BhavyaJain2004/WeatherApp)
+Search any city and get the latest weather from the OpenWeather API.
+
+`HTML` `CSS` `JavaScript`
+
+</td>
+</tr>
+</table>
+
+## 🧰 Tech Stack
+
+| Layer | Stack |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,js,ts,java,php,c" height="44" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,laravel" height="44" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,html,css" height="44" /> |
+| **Data & Cloud** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,gcp,aws" height="44" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman" height="44" /> |
+| **AI / ML** | `LangChain` `LangGraph` `RAG` `FAISS` `ChromaDB` `Hugging Face` `PyTorch` `QLoRA` |
+
+## 📊 Activity
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=BhavyaJain2004&theme=github-compact&hide_border=true" width="100%" alt="Contribution graph" />
