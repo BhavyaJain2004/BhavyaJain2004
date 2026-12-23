@@ -1,76 +1,111 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Bhavya%20Jain&fontSize=60&fontColor=ffffff&desc=AI%20%7C%20LLMs%20%7C%20Backend%20Engineering&descSize=18&descAlignY=65" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7C3AED,100:06B6D4&height=260&section=header&text=BHAVYA%20JAIN&fontSize=70&fontColor=ffffff&animation=fadeIn&desc=AI%20%2F%20LLM%20Builder%20%E2%80%A2%20Backend%20Engineer&descSize=20&descAlignY=72" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+with+LLMs+%26+RAG;Exploring+AI+Agents+with+LangGraph;Backend+Developer+%7C+Node.js+%2B+Laravel;Turning+ideas+into+working+APIs" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=900&color=22D3EE&center=true&vCenter=true&width=750&lines=%3E+Building+RAG+pipelines+%26+LLM+apps_;%3E+Shipping+REST+APIs+for+real+cricket+apps_;%3E+Exploring+AI+Agents+with+LangGraph_;%3E+Retrieve.+Reason.+Ship._" alt="intro" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/bhavya-jain-ai)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhavyajain2004@gmail.com)
+<br/>
+
+<a href="https://www.linkedin.com/in/bhavya-jain-ai"><img src="https://skillicons.dev/icons?i=linkedin" height="55" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
+<a href="mailto:bhavyajain2004@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="55" alt="Email" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=BhavyaJain2004&color=7C3AED&style=for-the-badge&label=PROFILE+VIEWS" alt="views" />
 
 </div>
 
-## 🧠 `whoami`
+---
+
+## 🧬 `system.init()`
 
 ```python
-class BhavyaJain:
-    role      = "Software Engineer Trainee @ Mo Magic Technologies (CricGiri)"
-    education = "B.Tech CSE, KIIT University (2022 - 2026)"
-    focus     = ["LLMs", "RAG", "AI Agents", "Backend Systems"]
-    building  = "REST APIs and admin panels for cricket applications"
+class BhavyaJain(Engineer):
+    role       = "Software Engineer Trainee @ Mo Magic Technologies (CricGiri)"
+    education  = "B.Tech CSE, KIIT University (2022 - 2026)"
+    interests  = ["LLMs", "RAG", "AI Agents", "Backend Architecture"]
+    open_to    = ["AI Engineer", "Backend Engineer"]
 
-    def motto(self):
-        return "Retrieve. Reason. Ship."
+    def pipeline(self, problem):
+        context = self.retrieve(problem)
+        plan    = self.reason(context)
+        return self.ship(plan)
 ```
 
-## ⚡ Tech Arsenal
-
-**AI / ML**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-6E40C9?style=flat-square)
-![QLoRA](https://img.shields.io/badge/QLoRA%20Fine--Tuning-6E40C9?style=flat-square)
-
-**Languages & Backend**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-**Databases & Tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-## 🚀 Featured Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| 🤖 [**Algorithm Architect**](https://github.com/BhavyaJain2004/DSA-RAG) | RAG-based DSA learning companion over 1,500+ problems and theory notes, with a visualizer | LangChain, FAISS, Llama-3, Mistral |
-| 📈 [**Stock Predictor**](https://github.com/BhavyaJain2004/Stockpredictor) | Predicts next-day closing price using market data | Python, Linear Regression |
-| 🏦 [**Bank Management**](https://github.com/BhavyaJain2004/BIB) | Full-stack banking app with fund transfers and history | Node.js, Express, MongoDB |
-| ⌨️ [**TypeMaster**](https://github.com/BhavyaJain2004/TypeMaster) | Terminal typing speed and accuracy test | Java |
-
-## 📊 GitHub Activity
+## 🏆 Highlights
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=BhavyaJain2004&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+| 🔌 **25+** | 🛠️ **3** | 📚 **1,500+** | 🎟️ **250+** |
+|:---:|:---:|:---:|:---:|
+| APIs optimized and debugged | Laravel admin panels designed | DSA problems and notes in my RAG knowledge base | participants on an event system I built |
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BhavyaJain2004&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution graph" />
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
+## ⚡ Tech Arsenal
+
+<div align="center">
+
+### 🤖 AI / ML
+<img src="https://skillicons.dev/icons?i=py,pytorch" height="50" />
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![FAISS](https://img.shields.io/badge/FAISS-7C3AED?style=for-the-badge)
+![QLoRA](https://img.shields.io/badge/QLoRA-06B6D4?style=for-the-badge)
+
+### ⚙️ Backend & Web
+<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,php,js,ts,react,nextjs,java,c" height="50" />
+
+### 🗄️ Data, Cloud & Tools
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,gcp,aws,docker,git,github,linux,postman" height="50" />
+
+</div>
+
+## 🚀 Featured Projects
+
+### 🤖 [Algorithm Architect](https://github.com/BhavyaJain2004/DSA-RAG): RAG-based DSA mentor
+> Ask a DSA question, get an answer grounded in a curated knowledge base.
+
+```mermaid
+flowchart LR
+    A[Question] --> B[FAISS retrieval]
+    B --> C[LangChain]
+    C --> D[Llama-3 / Mistral-7B]
+    D --> E[Solution + code + ASCII diagram]
+```
+
+- 📚 1,500+ problems and theory notes from LeetCode and GeeksforGeeks
+- 🧩 Interactive visualizer, multi-language code generation, ASCII diagrams
+
+`Python` `LangChain` `FAISS` `Hugging Face` `Streamlit`
+
+### 🏦 [Bhavya International Bank](https://github.com/BhavyaJain2004/BIB): full-stack banking system
+- 🔐 bcrypt password hashing and account-number login
+- 💸 Fund transfers with validation, deposits and transaction history
+
+`Node.js` `Express` `MongoDB`
+
+### 🧪 More Builds
+
+| Project | What it does | Built with |
+|---|---|---|
+| 📈 [Stock Predictor](https://github.com/BhavyaJain2004/Stockpredictor) | Predicts next-day closing price from Alpha Vantage data | Python, Linear Regression |
+| ⌨️ [TypeMaster](https://github.com/BhavyaJain2004/TypeMaster) | 60-second terminal typing test | Java |
+| 💰 [Bank System](https://github.com/BhavyaJain2004/BankManagementSystem) | Accounts, deposits and transfers | C |
+| 🌦️ [Weather App](https://github.com/BhavyaJain2004/WeatherApp) | Live city weather via OpenWeather API | HTML, CSS, JS |
+
+## 📊 Code Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=BhavyaJain2004&hide_border=true&background=0D1117&ring=7C3AED&fire=22D3EE&currStreakLabel=22D3EE&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=BhavyaJain2004&bg_color=0D1117&color=22D3EE&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="100%" alt="activity" />
+
+### 🤝 Building something with AI? Let's talk.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:7C3AED&height=120&section=footer" width="100%" />
 
 </div>
